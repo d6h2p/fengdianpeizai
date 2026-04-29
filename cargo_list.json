@@ -1,0 +1,50 @@
+[
+  {
+    "set_id": "WTG_001",
+    "desc": "1号风电机组套件",
+    "items": [
+      {
+        "id": "WTG_001_Nacelle",
+        "type": "nacelle",
+        "desc": "主机舱",         
+        "length": 12.5,
+        "width": 4.2,
+        "height": 4.5,
+        "weight": 135.0
+      },
+      {
+        "id": "WTG_001_Tower_Bottom",
+        "type": "tower",
+        "desc": "底段塔筒",
+        "length": 25.0,
+        "width": 5.0,
+        "height": 5.0,
+        "weight": 85.0
+      },
+      {
+        "id": "WTG_001_Blade_A",
+        "type": "blade",
+        "desc": "A相叶片",
+        "length": 76.0,
+        "width": 3.5,
+        "height": 3.8,
+        "weight": 22.0
+      },
+      {
+        "id": "WTG_001_Blade_B",
+        "type": "blade",
+        "desc": "B相叶片",
+        "length": 76.0,
+        "width": 3.5,
+        "height": 3.8,
+        "weight": 22.0
+      }
+    ]
+  },
+  {
+    "set_id": "WTG_002",
+    "desc": "2号风电机组套件",
+    "items": [
+    ]
+  }
+]

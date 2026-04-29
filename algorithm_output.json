@@ -1,0 +1,44 @@
+{
+  "cargo_items": [
+    {
+      "id": "Blade_A1", "type": "blade",
+      "actual_length": 76.0, "actual_width": 3.5, "actual_height": 3.8,
+      "length": 76.5, "width": 3.6, "height": 3.9,
+      "weight": 22.0,
+      "x": 40.0, "y": 11.5, "z": 4.5, "direction": 1
+    },
+    {
+      "id": "Nacelle_01", "type": "nacelle",
+      "actual_length": 12.5, "actual_width": 4.2, "actual_height": 4.5,
+      "length": 13.0, "width": 4.3, "height": 4.6,
+      "weight": 135.0,
+      "x": 40.0, "y": 11.5, "z": 9.0, "direction": 1
+    }
+  ],
+  "bypass_plates": [
+    {
+      "id": "Low_Slot_08",
+      "z": 4.5,
+      "x_min": 37.49, "x_max": 42.18,
+      "y_min": 0.0, "y_max": 23.0
+    },
+    {
+      "id": "Low_Slot_09",
+      "z": 4.5,
+      "x_min": 50, "x_max": 70,
+      "y_min": 0.0, "y_max": 23.0
+    },
+    {
+      "id": "High_Slot_08",
+      "z": 9.0,
+      "x_min": 37.49, "x_max": 42.18,
+      "y_min": 0.0, "y_max": 23.0
+    },
+    {
+      "id": "High_Slot_09",
+      "z": 9.0,
+      "x_min": 42.18, "x_max": 46.86,
+      "y_min": 0.0, "y_max": 23.0
+    }
+  ]
+}
